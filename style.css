@@ -1,0 +1,288 @@
+*{
+margin:0;
+padding:0;
+box-sizing:border-box;
+font-family: "Inter", "Segoe UI", sans-serif;
+}
+
+/* PAGE BACKGROUND */
+
+body{
+height:100vh;
+display:flex;
+justify-content:center;
+align-items:center;
+background:linear-gradient(
+135deg,
+#f1f3f7 0%,
+#e2e8f0 50%,
+#d6dee8 100%
+);
+}
+
+/* MAIN APP CONTAINER */
+
+.container{
+background:rgba(255,255,255,0.85);
+padding:45px;
+border-radius:25px;
+width:950px;
+box-shadow:
+0 40px 80px rgba(0,0,0,0.08),
+0 15px 30px rgba(0,0,0,0.05);
+backdrop-filter:blur(12px);
+border:1px solid rgba(255,255,255,0.6);
+text-align:center;
+}
+
+/* LANGUAGE CONTROLS */
+
+.top-controls{
+position:relative;
+display:flex;
+align-items:center;
+justify-content:space-between;
+margin-bottom:35px;
+}
+
+/* LEFT SIDE */
+
+.left-languages{
+display:flex;
+gap:12px;
+}
+
+/* RIGHT SIDE */
+
+.right-controls{
+display:flex;
+align-items:center;
+gap:15px;
+}
+
+/* CENTER SWAP BUTTON */
+
+.swap-center{
+position:absolute;
+left:50%;
+transform:translateX(-50%);
+}
+
+/* DROPDOWN STYLE */
+
+select{
+padding:12px 18px;
+border-radius:12px;
+border:1px solid #e5e7eb;
+background:white;
+font-size:15px;
+box-shadow:0 3px 8px rgba(0,0,0,0.05);
+cursor:pointer;
+transition:0.2s;
+}
+
+select:hover{
+border-color:#d1d5db;
+}
+
+/* SWAP BUTTON */
+
+#swapBtn{
+width:45px;
+height:45px;
+border-radius:10px;
+border:none;
+background:white;
+box-shadow:0 6px 15px rgba(0,0,0,0.1);
+cursor:pointer;
+font-size:18px;
+transition:0.25s;
+}
+
+#swapBtn:hover{
+transform:scale(1.05);
+box-shadow:0 8px 20px rgba(0,0,0,0.15);
+}
+
+/* TRANSLATION CARDS */
+
+.translator-box{
+display:flex;
+gap:30px;
+margin-bottom:35px;
+}
+
+/* CARD DESIGN */
+
+.card{
+flex:1;
+background:#f8fafc;
+padding:22px;
+border-radius:20px;
+box-shadow:
+0 12px 25px rgba(0,0,0,0.05),
+0 5px 10px rgba(0,0,0,0.03);
+text-align:left;
+transition:all 0.25s ease;
+}
+
+.card:hover{
+transform:translateY(-3px);
+box-shadow:
+0 18px 35px rgba(0,0,0,0.08);
+}
+
+/* LABEL */
+
+.label{
+display:block;
+text-align:left;
+font-size:14px;
+color:#7b8794;
+margin-bottom:10px;
+font-weight:500;
+}
+
+/* TEXTAREA */
+
+textarea{
+width:100%;
+height:130px;
+border:none;
+outline:none;
+resize:none;
+background:transparent;
+font-size:22px;
+line-height:1.4;
+font-weight:500;
+color:#1f2933;
+}
+
+/* CONTROLS */
+
+.card-controls{
+display:flex;
+justify-content:space-between;
+align-items:center;
+margin-top:15px;
+}
+
+/* LISTEN / COPY */
+
+.left-controls button{
+border:none;
+background:none;
+cursor:pointer;
+margin-right:12px;
+font-size:14px;
+color:#4b5563;
+transition:0.2s;
+}
+
+.left-controls button:hover{
+color:#2f80ed;
+}
+
+/* CHARACTER COUNTER */
+
+#charCount{
+font-size:13px;
+color:#7b8794;
+}
+
+/* TRANSLATE BUTTON */
+
+.translate-btn{
+padding:16px 70px;
+border:none;
+border-radius:35px;
+font-size:18px;
+font-weight:500;
+color:white;
+cursor:pointer;
+background:linear-gradient(
+90deg,
+#2f80ed,
+#56ccf2
+);
+box-shadow:
+0 12px 30px rgba(47,128,237,0.35);
+transition:all 0.3s;
+}
+
+.translate-btn:hover{
+transform:translateY(-2px) scale(1.03);
+box-shadow:
+0 18px 40px rgba(47,128,237,0.45);
+}
+
+/* LOADING TEXT */
+
+.loading{
+margin-top:18px;
+font-size:14px;
+color:#6b7280;
+display:none;
+}
+
+/* DARK MODE BUTTON */
+
+.dark-toggle{
+padding:8px 14px;
+border:none;
+border-radius:8px;
+background:#f1f3f7;
+cursor:pointer;
+font-size:14px;
+}
+
+/* DARK MODE BODY */
+
+.dark-mode{
+background:linear-gradient(
+135deg,
+#0f172a,
+#1e293b
+);
+}
+
+/* DARK MODE CONTAINER */
+
+.dark-mode .container{
+background:#1f2937;
+color:white;
+}
+
+/* DARK MODE CARDS */
+
+.dark-mode .card{
+background:#374151;
+color:white;
+}
+
+/* TEXTAREA DARK */
+
+.dark-mode textarea{
+color:white;
+}
+
+/* SELECT DROPDOWNS */
+
+.dark-mode select{
+background:#374151;
+color:white;
+border:1px solid #4b5563;
+}
+
+/* SWAP BUTTON */
+
+.dark-mode #swapBtn{
+background:#374151;
+color:white;
+}
+
+/* TRANSLATE BUTTON */
+
+.dark-mode .translate-btn{
+background:linear-gradient(90deg,#3b82f6,#22d3ee);
+}

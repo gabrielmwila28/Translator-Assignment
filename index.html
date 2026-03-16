@@ -1,0 +1,133 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Translator</title>
+
+<link rel="stylesheet" href="style.css">
+
+<!-- ICONS -->
+<link rel="stylesheet"
+href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+
+</head>
+
+<body>
+
+<div class="container">
+    <button id="darkModeToggle" class="dark-toggle">
+  Dark Mode
+</button>
+
+<!-- LANGUAGE CONTROLS -->
+
+<div class="top-controls">
+
+<div class="left-languages">
+
+<select id="detectLang">
+<option>Detect Language</option>
+</select>
+
+<select id="sourceLang">
+<option value="en" selected>English</option>
+<option value="fr">French</option>
+</select>
+
+</div>
+
+<div class="swap-center">
+<button id="swapBtn">⇄</button>
+</div>
+
+<div class="right-controls">
+
+<select id="targetLang">
+<option value="fr" selected>French</option>
+<option value="en">English</option>
+</select>
+
+<button id="darkModeToggle" class="dark-toggle">
+    
+</button>
+
+</div>
+
+</div>
+
+<!-- TRANSLATION BOX -->
+
+<div class="translator-box">
+
+<!-- INPUT CARD -->
+
+<div class="card">
+
+<p class="label">Input</p>
+
+<textarea id="inputText" maxlength="500">Hello, how are you</textarea>
+
+<div class="card-controls">
+
+<div class="left-controls">
+
+<button id="speakInput">
+<i class="fa-solid fa-volume-high"></i> Listen
+</button>
+
+<button id="copyInput">
+<i class="fa-regular fa-copy"></i> Copy
+</button>
+
+</div>
+
+<span id="charCount">18/500</span>
+
+</div>
+
+</div>
+
+
+<!-- OUTPUT CARD -->
+
+<div class="card">
+
+<p class="label">Output</p>
+
+<textarea id="outputText" readonly></textarea>
+
+<div class="card-controls">
+
+<div class="left-controls">
+
+<button id="speakOutput">
+<i class="fa-solid fa-volume-high"></i> Listen
+</button>
+
+<button id="copyOutput">
+<i class="fa-regular fa-copy"></i> Copy
+</button>
+
+</div>
+
+</div>
+
+</div>
+
+</div>
+
+
+<button id="translateBtn" class="translate-btn">
+Translate
+</button>
+
+<p id="loading" class="loading">Translating...</p>
+
+</div>
+
+<script src="script.js"></script>
+
+</body>
+</html>
